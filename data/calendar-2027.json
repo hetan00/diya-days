@@ -1,0 +1,3818 @@
+{
+  "year": 2027,
+  "source": {
+    "label": "LifeAstroAPI · London",
+    "url": "https://lifeastroapi.com/hindu-calendar/london/2027/",
+    "timeZone": "Europe/London",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "monthSystem": "amanta"
+  },
+  "entries": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "note": ""
+    },
+    {
+      "date": "2027-01-03",
+      "name": "Saphala Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-01-03",
+      "name": "Savitribai Phule Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Soma Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Saphala Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Margashirsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-01-08",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-09",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-01-11",
+      "name": "Lal Bahadur Shastri Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-11",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-12",
+      "name": "Swami Vivekananda Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-12",
+      "name": "National Youth Day",
+      "note": ""
+    },
+    {
+      "date": "2027-01-13",
+      "name": "Lohri",
+      "note": ""
+    },
+    {
+      "date": "2027-01-13",
+      "name": "Bhogi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-13",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Makara Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Pongal",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Uttarayana",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Thai Pongal",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Makaravilakku",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Poush Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Magh Bihu (Bhogali)",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Uttarayan (Gujarat Kite Festival)",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Magh Bihu",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Thai Pirappu",
+      "note": ""
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Guru Gobind Singh Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Mattu Pongal",
+      "note": ""
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Kanuma",
+      "note": ""
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Vasi Uttarayan",
+      "note": ""
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Banada Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Shakambhari Navratri Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Kaanum Pongal",
+      "note": ""
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-01-18",
+      "name": "Pausha Putrada Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-01-18",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-01-19",
+      "name": "Pausha Putrada Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-01-20",
+      "name": "Budha Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-01-20",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-01-21",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Thai Poosam",
+      "note": ""
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Pausha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Shakambhari Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-23",
+      "name": "Netaji Subhas Chandra Bose Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-25",
+      "name": "Sakat Chauth",
+      "note": ""
+    },
+    {
+      "date": "2027-01-25",
+      "name": "Lambodara Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-25",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-25",
+      "name": "Tilkut Chauth",
+      "note": ""
+    },
+    {
+      "date": "2027-01-26",
+      "name": "Republic Day",
+      "note": ""
+    },
+    {
+      "date": "2027-01-28",
+      "name": "Swami Vivekananda Jayanti (Tithi)",
+      "note": ""
+    },
+    {
+      "date": "2027-01-28",
+      "name": "Lala Lajpat Rai Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-01-28",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-01-30",
+      "name": "Gandhi Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-01-30",
+      "name": "Martyrs' Day (Shaheed Diwas)",
+      "note": ""
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Shattila Ekadashi",
+      "note": "smarta"
+    },
+    {
+      "date": "2027-02-02",
+      "name": "Vaishnava Shattila Ekadashi",
+      "note": "vaishnava"
+    },
+    {
+      "date": "2027-02-02",
+      "name": "Shattila Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-02-03",
+      "name": "Budha Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-02-03",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-02-04",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Mauni Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Mauni Amavas",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Pausha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Shani Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Surya Grahan (Valayakara)",
+      "note": "not visible from this location; nakshatra Dhanishta"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Thai Amavasai",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Magha Navratri",
+      "note": ""
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-02-10",
+      "name": "Ganesh Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-02-10",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Vasant Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Saraswati Puja (Vasant Panchami)",
+      "note": ""
+    },
+    {
+      "date": "2027-02-12",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Ratha Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Kumbha Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-02-14",
+      "name": "Bhishma Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-02-14",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-02-14",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-02-17",
+      "name": "Jaya Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-02-18",
+      "name": "Guru Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-02-18",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-02-18",
+      "name": "Jaya Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-02-19",
+      "name": "Chhatrapati Shivaji Maharaj Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Magha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Chandra Grahan (Upachchaya)",
+      "note": "visible from this location; nakshatra Magha"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Guru Ravidas Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-02-21",
+      "name": "Masi Magam",
+      "note": ""
+    },
+    {
+      "date": "2027-02-21",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-02-22",
+      "name": "Tukaram Beej",
+      "note": ""
+    },
+    {
+      "date": "2027-02-23",
+      "name": "Dwijapriya Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-02-23",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-02-23",
+      "name": "Angarki Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-02-27",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-02-28",
+      "name": "Dr. Rajendra Prasad Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-02",
+      "name": "Dayananda Saraswati Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-03",
+      "name": "Vijaya Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-03-04",
+      "name": "Vijaya Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-03-05",
+      "name": "Shukra Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-03-05",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Maha Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-03-07",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-03-07",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Magha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Somavati Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Phulera Dooj",
+      "note": ""
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Ramakrishna Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-03-14",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-14",
+      "name": "Bhanu Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-03-15",
+      "name": "Karadaiyan Nombu",
+      "note": ""
+    },
+    {
+      "date": "2027-03-15",
+      "name": "Meena Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-15",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-03-18",
+      "name": "Amalaki Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-03-19",
+      "name": "Shukra Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-03-19",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-03-19",
+      "name": "Amalaki Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Holika Dahan",
+      "note": ""
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Chhoti Holi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Purnima Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Vasanta Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Panguni Uthiram",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Holi",
+      "note": "day after Holika Dahan"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Rangwali Holi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Phalguna Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Dol Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Chaitanya Mahaprabhu Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Dol Jatra",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Dhulandi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Lakshmi Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-03-23",
+      "name": "Shaheed Diwas (Bhagat Singh, Sukhdev, Rajguru)",
+      "note": ""
+    },
+    {
+      "date": "2027-03-24",
+      "name": "Bhai Dooj",
+      "note": ""
+    },
+    {
+      "date": "2027-03-24",
+      "name": "Bhratri Dwitiya",
+      "note": ""
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Bhalachandra Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Chhatrapati Shivaji Maharaj Jayanti (Tithi)",
+      "note": ""
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "note": ""
+    },
+    {
+      "date": "2027-03-27",
+      "name": "Ranga Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Sheetala Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Easter Sunday",
+      "note": ""
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Sheetala Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Basoda",
+      "note": ""
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-04-02",
+      "name": "Papamochani Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "Papamochani Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "Ravi Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-04-04",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-04-04",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-04-06",
+      "name": "Phalguna Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-04-06",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-04-06",
+      "name": "Bhaumvati Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-04-06",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-04-06",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Chaitra Navratri",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Ghatasthapana (Chaitra)",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Ugadi",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Gudi Padwa",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Nutan Varsh Prarambha",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-04-08",
+      "name": "Cheti Chand",
+      "note": ""
+    },
+    {
+      "date": "2027-04-09",
+      "name": "Gangaur",
+      "note": ""
+    },
+    {
+      "date": "2027-04-09",
+      "name": "Gauri Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-04-09",
+      "name": "Matsya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-09",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-04-10",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Lakshmi Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Jyotiba Phule Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-12",
+      "name": "Yamuna Chhath",
+      "note": ""
+    },
+    {
+      "date": "2027-04-12",
+      "name": "Skanda Shashthi (Chaitra)",
+      "note": ""
+    },
+    {
+      "date": "2027-04-12",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-04-13",
+      "name": "Chaitra Navratri Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Rama Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Mesha Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Solar New Year",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Baisakhi",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Dr. B. R. Ambedkar Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Vishu",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Puthandu",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Pohela Boishakh",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Bohag Bihu",
+      "note": ""
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-04-15",
+      "name": "Vaishnava Rama Navami (ISKCON)",
+      "note": ""
+    },
+    {
+      "date": "2027-04-15",
+      "name": "Swaminarayan Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-16",
+      "name": "Kamada Ekadashi",
+      "note": "smarta"
+    },
+    {
+      "date": "2027-04-16",
+      "name": "Chaitra Navratri Parana",
+      "note": ""
+    },
+    {
+      "date": "2027-04-17",
+      "name": "Vaishnava Kamada Ekadashi",
+      "note": "vaishnava"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "Gauna Kamada Ekadashi",
+      "note": "gauna (secondary) ekadashi"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "Kamada Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "Mahavir Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-18",
+      "name": "Ravi Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-04-18",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Hanuman Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Hanuman Janmotsava",
+      "note": ""
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Chaitra Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Chitra Pournami",
+      "note": ""
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-04-20",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-04-21",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-04-23",
+      "name": "Vikata Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-04-23",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-04-28",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Varuthini Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Vallabhacharya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Soma Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Varuthini Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-05-04",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-05-05",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-05-05",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Chaitra Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-05-07",
+      "name": "Rabindranath Tagore Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-07",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Parashurama Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Akshaya Tritiya",
+      "note": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Basava Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Gopal Krishna Gokhale Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-05-10",
+      "name": "Adi Shankaracharya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-10",
+      "name": "Surdas Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-11",
+      "name": "Ramanuja Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-11",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-05-12",
+      "name": "Ganga Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-05-13",
+      "name": "Bagalamukhi Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-13",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-05-14",
+      "name": "Sita Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-05-14",
+      "name": "Janaki Jayanti (Vaishakha)",
+      "note": ""
+    },
+    {
+      "date": "2027-05-15",
+      "name": "Vrishabha Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Mohini Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Soma Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Mohini Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-05-18",
+      "name": "Narasimha Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-19",
+      "name": "Kurma Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-19",
+      "name": "Purnima Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-05-19",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Buddha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Buddha Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Vaishakha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Vaikasi Visakam",
+      "note": ""
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-21",
+      "name": "Narada Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-05-21",
+      "name": "Rajiv Gandhi Punyatithi (Anti-Terrorism Day)",
+      "note": ""
+    },
+    {
+      "date": "2027-05-23",
+      "name": "Ekadanta Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-05-23",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Jawaharlal Nehru Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-05-28",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Apara Ekadashi",
+      "note": "smarta"
+    },
+    {
+      "date": "2027-06-01",
+      "name": "Vaishnava Apara Ekadashi",
+      "note": "vaishnava"
+    },
+    {
+      "date": "2027-06-01",
+      "name": "Gauna Apara Ekadashi",
+      "note": "gauna (secondary) ekadashi"
+    },
+    {
+      "date": "2027-06-01",
+      "name": "Apara Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-06-02",
+      "name": "Budha Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-06-02",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-06-03",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-06-03",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Vat Savitri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Shani Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Vaishakha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-06-04",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-06-05",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-05",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Maharana Pratap Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Rambha Tritiya",
+      "note": ""
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-06-08",
+      "name": "Guru Arjan Dev Martyrdom Day",
+      "note": ""
+    },
+    {
+      "date": "2027-06-09",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-06-11",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-06-12",
+      "name": "Mahesh Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-06-13",
+      "name": "Ganga Dussehra",
+      "note": ""
+    },
+    {
+      "date": "2027-06-14",
+      "name": "Nirjala Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-06-14",
+      "name": "Gayatri Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-15",
+      "name": "Mithuna Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-15",
+      "name": "Nirjala Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-06-16",
+      "name": "Budha Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-06-16",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Jyeshtha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Vat Purnima Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Kabir Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Snana Yatra",
+      "note": ""
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-06-19",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-06-21",
+      "name": "International Yoga Day",
+      "note": ""
+    },
+    {
+      "date": "2027-06-22",
+      "name": "Krishnapingala Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-06-22",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-06-22",
+      "name": "Angarki Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-06-26",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-06-30",
+      "name": "Yogini Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-06-30",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Guru Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Yogini Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-07-02",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-07-03",
+      "name": "Jyeshtha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-07-03",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-07-03",
+      "name": "Shani Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-07-03",
+      "name": "Ashadha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-07-03",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-07-03",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-07-04",
+      "name": "Ashadha Navratri",
+      "note": ""
+    },
+    {
+      "date": "2027-07-04",
+      "name": "Swami Vivekananda Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-07-04",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Jagannath Rathyatra",
+      "note": ""
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-07-07",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-07-09",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-07-11",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-07-13",
+      "name": "Bahuda Yatra",
+      "note": ""
+    },
+    {
+      "date": "2027-07-14",
+      "name": "Devshayani Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-07-15",
+      "name": "Guru Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-15",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-15",
+      "name": "Devshayani Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-07-16",
+      "name": "Jayaparvati Vrat Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-07-16",
+      "name": "Karka Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-07-16",
+      "name": "Dakshinayana",
+      "note": ""
+    },
+    {
+      "date": "2027-07-16",
+      "name": "Aadi Pirappu",
+      "note": ""
+    },
+    {
+      "date": "2027-07-17",
+      "name": "Kokila Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-17",
+      "name": "Purnima Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Guru Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Vyasa Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Ashadha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Chandra Grahan (Upachchaya)",
+      "note": "not visible from this location; nakshatra Uttara Ashadha"
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-07-18",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-07-19",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-07-21",
+      "name": "Jayaparvati Vrat Ends",
+      "note": ""
+    },
+    {
+      "date": "2027-07-22",
+      "name": "Gajanana Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-07-22",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-07-23",
+      "name": "Bal Gangadhar Tilak Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-07-23",
+      "name": "Chandra Shekhar Azad Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-07-26",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-07-27",
+      "name": "Dr. A. P. J. Abdul Kalam Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-07-28",
+      "name": "Aadi Krittika",
+      "note": ""
+    },
+    {
+      "date": "2027-07-28",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-07-29",
+      "name": "Kamika Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-07-30",
+      "name": "Shukra Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-30",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-07-30",
+      "name": "Kamika Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-07-31",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-08-01",
+      "name": "Bal Gangadhar Tilak Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-01",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-01",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Ashadha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Somavati Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Surya Grahan (Purna)",
+      "note": "visible from this location; nakshatra Pushya"
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Aadi Amavasai",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Bheemana Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Hariyali Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-03",
+      "name": "Aadi Perukku",
+      "note": ""
+    },
+    {
+      "date": "2027-08-03",
+      "name": "Mangala Gauri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-04",
+      "name": "Hariyali Teej",
+      "note": ""
+    },
+    {
+      "date": "2027-08-04",
+      "name": "Aadi Pooram",
+      "note": ""
+    },
+    {
+      "date": "2027-08-04",
+      "name": "Budhwar Vrat (Shravan)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-04",
+      "name": "Teeyan",
+      "note": ""
+    },
+    {
+      "date": "2027-08-04",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-08-05",
+      "name": "Vinayaka Chaturthi (Shravana)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-05",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-06",
+      "name": "Nag Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-08-06",
+      "name": "Shravan Shukravar (Jivati Puja)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-06",
+      "name": "Naga Panchami (Karnataka)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-07",
+      "name": "Kalki Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-07",
+      "name": "Shravan Shanivar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-07",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-08",
+      "name": "Tulsidas Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-08",
+      "name": "Bhanu Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-08-09",
+      "name": "Shravan Somwar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-09",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-08-10",
+      "name": "Mangala Gauri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-11",
+      "name": "Budhwar Vrat (Shravan)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-12",
+      "name": "Shravana Putrada Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-08-13",
+      "name": "Varalakshmi Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-13",
+      "name": "Shravan Shukravar (Jivati Puja)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-13",
+      "name": "Shravana Putrada Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Shani Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Shravan Shanivar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Independence Day",
+      "note": ""
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Sri Aurobindo Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Raksha Bandhan",
+      "note": "Bhadra rule applied"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Rakhi",
+      "note": "Bhadra rule applied"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Shravan Somwar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Atal Bihari Vajpayee Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Purnima Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Shravana Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Chandra Grahan (Upachchaya)",
+      "note": "not visible from this location; nakshatra Dhanishta"
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Narali Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Avani Avittam",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Mangala Gauri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Gayatri Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Hayagriva Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Sanskrit Diwas",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Simha Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-08-18",
+      "name": "Budhwar Vrat (Shravan)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-20",
+      "name": "Kajari Teej",
+      "note": ""
+    },
+    {
+      "date": "2027-08-20",
+      "name": "Heramba Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-20",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-20",
+      "name": "Bahula Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-20",
+      "name": "Shravan Shukravar (Jivati Puja)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-21",
+      "name": "Shravan Shanivar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-23",
+      "name": "Hala Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-23",
+      "name": "Shravan Somwar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-23",
+      "name": "Balarama Jayanti (Hala Shashthi)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-24",
+      "name": "Mangala Gauri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-24",
+      "name": "Janmashtami (Smarta)",
+      "note": "Smarta observance: Ashtami overlaps nishita"
+    },
+    {
+      "date": "2027-08-24",
+      "name": "Krishna Janmashtami (Smarta, Nishita)",
+      "note": "Ashtami overlaps nishita on this night"
+    },
+    {
+      "date": "2027-08-24",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-08-24",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-08-25",
+      "name": "Krishna Janmashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-08-25",
+      "name": "Janmashtami (ISKCON)",
+      "note": "Vaishnava / ISKCON observance on the udaya-Ashtami day"
+    },
+    {
+      "date": "2027-08-25",
+      "name": "Budhwar Vrat (Shravan)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-26",
+      "name": "Dahi Handi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-27",
+      "name": "Aja Ekadashi",
+      "note": "smarta"
+    },
+    {
+      "date": "2027-08-27",
+      "name": "Shravan Shukravar (Jivati Puja)",
+      "note": ""
+    },
+    {
+      "date": "2027-08-28",
+      "name": "Bachha Baras Dwadashi",
+      "note": ""
+    },
+    {
+      "date": "2027-08-28",
+      "name": "Vaishnava Aja Ekadashi",
+      "note": "vaishnava"
+    },
+    {
+      "date": "2027-08-28",
+      "name": "Gauna Aja Ekadashi",
+      "note": "gauna (secondary) ekadashi"
+    },
+    {
+      "date": "2027-08-28",
+      "name": "Shravan Shanivar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-28",
+      "name": "Aja Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-08-29",
+      "name": "Ravi Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-29",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-30",
+      "name": "Shravan Somwar",
+      "note": ""
+    },
+    {
+      "date": "2027-08-30",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Shravana Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Pithori Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Pola",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Mangala Gauri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Bail Pola",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Polala Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Bhaumvati Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-09-01",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-02",
+      "name": "Varaha Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-02",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-09-03",
+      "name": "Hartalika Teej",
+      "note": ""
+    },
+    {
+      "date": "2027-09-03",
+      "name": "Ganesh Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-03",
+      "name": "Gowri Habba",
+      "note": ""
+    },
+    {
+      "date": "2027-09-03",
+      "name": "Undralla Taddi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-03",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-04",
+      "name": "Rishi Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-05",
+      "name": "Balarama Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-05",
+      "name": "Rishi Panchami (Maharashtra)",
+      "note": ""
+    },
+    {
+      "date": "2027-09-05",
+      "name": "Teachers' Day",
+      "note": ""
+    },
+    {
+      "date": "2027-09-05",
+      "name": "Dr. Sarvepalli Radhakrishnan Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-06",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-07",
+      "name": "Radha Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-07",
+      "name": "Gauri Avahan",
+      "note": ""
+    },
+    {
+      "date": "2027-09-07",
+      "name": "Lalita Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-07",
+      "name": "Durva Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-08",
+      "name": "Mahalakshmi Vrat Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-09-08",
+      "name": "Jyeshtha Gauri Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-09-08",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-09",
+      "name": "Gauri Visarjan",
+      "note": ""
+    },
+    {
+      "date": "2027-09-09",
+      "name": "Avani Moolam",
+      "note": ""
+    },
+    {
+      "date": "2027-09-11",
+      "name": "Parsva Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "Uthradam",
+      "note": "first Onam"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "Onam",
+      "note": ""
+    },
+    {
+      "date": "2027-09-12",
+      "name": "Thiruvonam",
+      "note": ""
+    },
+    {
+      "date": "2027-09-12",
+      "name": "Ravi Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-09-12",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-09-12",
+      "name": "Vamana Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-12",
+      "name": "Parsva Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-09-13",
+      "name": "Avittam",
+      "note": "third Onam"
+    },
+    {
+      "date": "2027-09-14",
+      "name": "Anant Chaturdashi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-14",
+      "name": "Ganesh Visarjan",
+      "note": ""
+    },
+    {
+      "date": "2027-09-14",
+      "name": "Hindi Diwas",
+      "note": ""
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Bhadrapada Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Purnima Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-15",
+      "name": "M. Visvesvaraya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Engineer's Day",
+      "note": ""
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Pitrupaksha Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Pratipada Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Mahalaya Paksha Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Vishwakarma Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Dwitiya Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Kanya Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-18",
+      "name": "Tritiya Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Vighnaraja Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Bharani Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Chaturthi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-20",
+      "name": "Panchami Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-20",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-09-21",
+      "name": "Shashthi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-22",
+      "name": "Saptami Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-22",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-23",
+      "name": "Mahalakshmi Vrat Ends",
+      "note": ""
+    },
+    {
+      "date": "2027-09-23",
+      "name": "Jivitputrika Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-09-23",
+      "name": "Ashtami Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-24",
+      "name": "Matri Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-09-24",
+      "name": "Navami Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-25",
+      "name": "Dashami Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-26",
+      "name": "Indira Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-09-26",
+      "name": "Ekadashi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Soma Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Magha Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Dwadashi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Sanyasi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Trayodashi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-27",
+      "name": "Indira Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-09-28",
+      "name": "Chaturdashi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-28",
+      "name": "Ghata Chaturdashi Shraddha",
+      "note": ""
+    },
+    {
+      "date": "2027-09-28",
+      "name": "Bhagat Singh Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-28",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Sarva Pitru Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Mahalaya Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Bhadrapada Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Bathukamma Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-09-29",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-09-30",
+      "name": "Sharad Navratri",
+      "note": ""
+    },
+    {
+      "date": "2027-09-30",
+      "name": "Ghatasthapana",
+      "note": ""
+    },
+    {
+      "date": "2027-09-30",
+      "name": "Navratri Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-09-30",
+      "name": "Maharaja Agrasen Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-09-30",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-01",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-10-02",
+      "name": "Gandhi Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-02",
+      "name": "Lal Bahadur Shastri Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-03",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-04",
+      "name": "Upang Lalita Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-05",
+      "name": "Maha Shashthi (Bodhon)",
+      "note": ""
+    },
+    {
+      "date": "2027-10-05",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-06",
+      "name": "Maha Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-06",
+      "name": "Saraswati Avahan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-07",
+      "name": "Durga Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-07",
+      "name": "Maha Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-07",
+      "name": "Saraswati Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-10-07",
+      "name": "Saddula Bathukamma",
+      "note": ""
+    },
+    {
+      "date": "2027-10-07",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-08",
+      "name": "Maha Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-08",
+      "name": "Saraswati Balidan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Dussehra",
+      "note": ""
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Vijayadashami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Durga Visarjan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Saraswati Visarjan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Madhvacharya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Papankusha Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Jayaprakash Narayan Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-12",
+      "name": "Bhauma Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-12",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-12",
+      "name": "Papankusha Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-10-14",
+      "name": "Kojagara Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-10-14",
+      "name": "Sharad Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-10-14",
+      "name": "Kojagori Lakshmi Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-10-14",
+      "name": "Purnima Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Ashwina Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Valmiki Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Kumar Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Meerabai Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Dr. A. P. J. Abdul Kalam Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-10-15",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-16",
+      "name": "Kartik Snan Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-10-16",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-17",
+      "name": "Atla Tadde",
+      "note": ""
+    },
+    {
+      "date": "2027-10-17",
+      "name": "Kati Bihu",
+      "note": ""
+    },
+    {
+      "date": "2027-10-17",
+      "name": "Tula Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-18",
+      "name": "Karwa Chauth",
+      "note": ""
+    },
+    {
+      "date": "2027-10-18",
+      "name": "Vakratunda Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-18",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-18",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-10-22",
+      "name": "Ahoi Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-22",
+      "name": "Radha Kunda Snan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-22",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-10-25",
+      "name": "Rama Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-10-26",
+      "name": "Govatsa Dwadashi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-26",
+      "name": "Vasu Baras",
+      "note": ""
+    },
+    {
+      "date": "2027-10-26",
+      "name": "Vagh Baras",
+      "note": ""
+    },
+    {
+      "date": "2027-10-26",
+      "name": "Rama Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Dhanteras",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Dhanvantari Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Budha Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Yama Deepam",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Kali Chaudas",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Hanuman Puja (Kali Chaudas)",
+      "note": ""
+    },
+    {
+      "date": "2027-10-27",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Narak Chaturdashi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Chhoti Diwali",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Diwali",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Lakshmi Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Kali Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Mahavir Nirvana Diwas",
+      "note": ""
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Kedar Gauri Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Ashwina Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Diwali Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Govardhan Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Annakut",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Bhaiya Dooj",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Bhai Dooj",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Yama Dwitiya",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Bali Pratipada",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Bhai Phonta",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Gujarati New Year (Bestu Varas)",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Dyuta Krida",
+      "note": ""
+    },
+    {
+      "date": "2027-10-30",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Sardar Vallabhbhai Patel Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Rashtriya Ekta Diwas",
+      "note": ""
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Indira Gandhi Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Nagula Chavithi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-03",
+      "name": "Labh Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-04",
+      "name": "Chhath Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-11-04",
+      "name": "Surya Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-04",
+      "name": "Kanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-04",
+      "name": "Soorasamharam",
+      "note": ""
+    },
+    {
+      "date": "2027-11-04",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-06",
+      "name": "Gopashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-06",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-07",
+      "name": "Akshaya Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-07",
+      "name": "Amla Navami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-07",
+      "name": "Jagaddhatri Puja",
+      "note": ""
+    },
+    {
+      "date": "2027-11-08",
+      "name": "Kansa Vadh",
+      "note": ""
+    },
+    {
+      "date": "2027-11-09",
+      "name": "Devutthana Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-11-09",
+      "name": "Bhishma Panchak Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-11-10",
+      "name": "Tulasi Vivah",
+      "note": ""
+    },
+    {
+      "date": "2027-11-10",
+      "name": "Devutthana Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Guru Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Vishweshwara Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-11-12",
+      "name": "Vaikuntha Chaturdashi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-12",
+      "name": "Manikarnika Snan",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Dev Diwali",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Kartika Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Guru Nanak Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Bhishma Panchak Ends",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Thiru Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-11-14",
+      "name": "Jawaharlal Nehru Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-14",
+      "name": "Children's Day",
+      "note": ""
+    },
+    {
+      "date": "2027-11-14",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-14",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-11-15",
+      "name": "Birsa Munda Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-15",
+      "name": "Janjatiya Gaurav Diwas",
+      "note": ""
+    },
+    {
+      "date": "2027-11-16",
+      "name": "Mandala Kalam Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-11-16",
+      "name": "Vrishchika Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-17",
+      "name": "Ganadhipa Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-17",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-11-19",
+      "name": "Rani Lakshmibai Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-19",
+      "name": "Indira Gandhi Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-20",
+      "name": "Kalabhairav Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-20",
+      "name": "Kalabhairav Ashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-20",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-21",
+      "name": "Prathamastami",
+      "note": ""
+    },
+    {
+      "date": "2027-11-23",
+      "name": "Utpanna Ekadashi",
+      "note": "smarta"
+    },
+    {
+      "date": "2027-11-24",
+      "name": "Guru Tegh Bahadur Martyrdom Day",
+      "note": ""
+    },
+    {
+      "date": "2027-11-24",
+      "name": "Vaishnava Utpanna Ekadashi",
+      "note": "vaishnava"
+    },
+    {
+      "date": "2027-11-24",
+      "name": "Gauna Utpanna Ekadashi",
+      "note": "gauna (secondary) ekadashi"
+    },
+    {
+      "date": "2027-11-24",
+      "name": "Utpanna Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Guru Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-11-26",
+      "name": "Constitution Day",
+      "note": ""
+    },
+    {
+      "date": "2027-11-26",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-11-27",
+      "name": "Kartika Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-11-27",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-11-27",
+      "name": "Shani Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-11-27",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-11-27",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-11-28",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-11-29",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-12-01",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-03",
+      "name": "Vivah Panchami",
+      "note": ""
+    },
+    {
+      "date": "2027-12-03",
+      "name": "Dr. Rajendra Prasad Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "Champa Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "Subrahmanya Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "Champa Shashthi (Khandoba)",
+      "note": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "Subrahmanya Shashthi (Skanda)",
+      "note": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "Skanda Shashthi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-05",
+      "name": "Bhanu Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-12-06",
+      "name": "Mahaparinirvan Diwas (Dr. B. R. Ambedkar Punyatithi)",
+      "note": ""
+    },
+    {
+      "date": "2027-12-06",
+      "name": "Masik Durgashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-12-09",
+      "name": "Gita Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-09",
+      "name": "Mokshada Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-12-10",
+      "name": "Mokshada Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "Karthigai Deepam",
+      "note": ""
+    },
+    {
+      "date": "2027-12-11",
+      "name": "Shani Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-12-11",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-12-11",
+      "name": "Masik Karthigai",
+      "note": ""
+    },
+    {
+      "date": "2027-12-12",
+      "name": "Dattatreya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-13",
+      "name": "Margashirsha Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-12-13",
+      "name": "Purnima",
+      "note": ""
+    },
+    {
+      "date": "2027-12-13",
+      "name": "Annapurna Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-13",
+      "name": "Satyanarayana Puja",
+      "note": "Satyanarayana vrat and katha are performed on Purnima"
+    },
+    {
+      "date": "2027-12-13",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-12-14",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-15",
+      "name": "Sardar Vallabhbhai Patel Punyatithi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-16",
+      "name": "Akhuratha Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-16",
+      "name": "Sankashti Chaturthi",
+      "note": ""
+    },
+    {
+      "date": "2027-12-16",
+      "name": "Dhanu Sankranti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-16",
+      "name": "Dhanurmas Begins",
+      "note": ""
+    },
+    {
+      "date": "2027-12-19",
+      "name": "Bhanu Saptami",
+      "note": ""
+    },
+    {
+      "date": "2027-12-19",
+      "name": "Kalashtami",
+      "note": ""
+    },
+    {
+      "date": "2027-12-23",
+      "name": "Saphala Ekadashi",
+      "note": "smarta and vaishnava on the same day"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Saphala Ekadashi Parana",
+      "note": "Break the Ekadashi fast within the parana window"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Shani Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Pradosh Vrat",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Madan Mohan Malaviya Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Atal Bihari Vajpayee Jayanti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Good Governance Day",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Masik Shivaratri",
+      "note": ""
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Margashirsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Somavati Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Darsha Amavasya",
+      "note": ""
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Anvadhan",
+      "note": ""
+    },
+    {
+      "date": "2027-12-28",
+      "name": "Ishti",
+      "note": ""
+    },
+    {
+      "date": "2027-12-29",
+      "name": "Chandra Darshana",
+      "note": ""
+    },
+    {
+      "date": "2027-12-31",
+      "name": "Vinayaka Chaturthi",
+      "note": ""
+    }
+  ]
+}
